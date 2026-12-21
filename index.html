@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EarnSphere - Online Earning Blog</title>
+
+<meta name="description" content="EarnSphere provides helpful guides about online earning, freelancing, blogging and digital skills for beginners.">
+
+<meta name="keywords" content="online earning, freelancing, blogging, digital skills, EarnSphere">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="logo.png" alt="EarnSphere Logo" class="logo">
+        <h1>Welcome to EarnSphere</h1>
+        <p>Learn, Explore and Earn Online</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="online-earning.html">Online Earning</a>
+        <a href="freelancing.html">Freelancing</a>
+        <a href="blogging.html">Blogging</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+            placeholder="Search articles..."
+            oninput="searchArticles()">
+        <button onclick="searchArticles()">Search</button>
+    </div>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome to EarnSphere</h2>
+            <p>
+                Discover the best ways to earn money online.
+                Learn freelancing, blogging and digital skills.
+            </p>
+            <a href="online-earning.html" class="read-more">
+                Explore Now
+            </a>
+        </section>
+
+        <section class="blog-section">
+            <h2>Explore Our Topics</h2>
+
+            <div class="blog-container">
+
+                <div class="blog-card">
+                    <h3>Online Earning</h3>
+                    <p>Learn different ways to earn money online.</p>
+                    <a href="online-earning.html">Read More</a>
+                </div>
+
+                <div class="blog-card">
+                    <h3>Freelancing</h3>
+                    <p>Discover freelancing skills and opportunities.</p>
+                    <a href="freelancing.html">Read More</a>
+                </div>
+
+                <div class="blog-card">
+                    <h3>Blogging</h3>
+                    <p>Learn how to start and grow your own blog.</p>
+                    <a href="blogging.html">Read More</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="latest-articles">
+            <h2>Latest Articles</h2>
+
+            <div class="blog-container">
+
+                <div class="blog-card">
+                    <h3>How to Start Online Earning</h3>
+                    <p>
+                        Learn the basics of earning money online.
+                    </p>
+                    <a href="online-earning.html" class="btn">
+                        Read More
+                    </a>
+                </div>
+
+                <div class="blog-card">
+                    <h3>Freelancing for Beginners</h3>
+                    <p>
+                        Discover how to start your freelancing journey.
+                    </p>
+                    <a href="freelancing.html" class="btn">
+                        Read More
+                    </a>
+                </div>
+
+                <div class="blog-card">
+                    <h3>Start Your Own Blog</h3>
+                    <p>
+                        Learn how to create and manage a blog.
+                    </p>
+                    <a href="blogging.html" class="btn">
+                        Read More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 EarnSphere. All Rights Reserved.</p>
+        <p>Learn Today, Earn Tomorrow!</p>
+    </footer>
+
+    <script>
+        function searchArticles() {
+            let input = document.getElementById("searchInput")
+                .value.toLowerCase().trim();
+
+            let cards = document.querySelectorAll(".blog-card");
+
+            cards.forEach(function(card) {
+                let text = card.innerText.toLowerCase();
+
+                if (text.includes(input)) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
